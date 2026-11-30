@@ -13,6 +13,13 @@ def get_daily_player():
     index = date.today().toordinal() % len(players)
     return players[index]
 
+def compare_guess(guess, answer):
+    result = {}
+    for field in ["school", "conference", "position"]:
+        result[field] = guess[field] == answer[field]
+    result["correct"] = guess["name"] == answer["name"]
+    return result
+
 @app.route("/")
 def home():
     return "Bracket Brain"
