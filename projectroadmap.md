@@ -17,6 +17,6 @@
 - [x] Starter player data (players.json)
 - [x] Daily player selection
 - [x] Guess comparison logic
-- [ ] Guess input form and results page
+- [x] Guess input form and results page
 - [ ] Hints and scoring
 - [ ] Streaks and share grid
