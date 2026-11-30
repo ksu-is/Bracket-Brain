@@ -1,6 +1,17 @@
+import json
+from datetime import date
 from flask import Flask
 
 app = Flask(__name__)
+
+def load_players():
+    with open("players.json") as f:
+        return json.load(f)
+
+def get_daily_player():
+    players = load_players()
+    index = date.today().toordinal() % len(players)
+    return players[index]
 
 @app.route("/")
 def home():
