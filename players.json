@@ -1,0 +1,7 @@
+[
+  {"name": "Zion Williamson", "school": "Duke", "conference": "ACC", "position": "Forward"},
+  {"name": "Stephen Curry", "school": "Davidson", "conference": "Southern", "position": "Guard"},
+  {"name": "Kemba Walker", "school": "UConn", "conference": "Big East", "position": "Guard"},
+  {"name": "Anthony Davis", "school": "Kentucky", "conference": "SEC", "position": "Forward"},
+  {"name": "Jalen Brunson", "school": "Villanova", "conference": "Big East", "position": "Guard"}
+]
